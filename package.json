@@ -9,5 +9,8 @@
   "dependencies": {
     "express": "^4.19.2",
     "multer": "^1.4.5-lts.1"
+  },
+  "optionalDependencies": {
+    "aether-scroll-landing-page": "github:ecoartic/xyz_clean#4744c072bac7cb2ca4199fc11b35c55afca6c35c"
   }
 }
